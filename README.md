@@ -1,0 +1,1 @@
+This project is a simple User Authentication Website developed to demonstrate how login and registration systems work in web applications.The application verifies user credentials with stored data and grants access only to authenticated users.
